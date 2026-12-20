@@ -1,6 +1,6 @@
 ---
 title: "Ansible로 보안 점검 자동화하기 (1) 왜 Ansible인가, 그리고 실습 환경"
-date: 2026-12-20 14:00:00 +0900
+date: 2026-12-20 13:00:00 +0900
 categories: [보안 자동화, Ansible]
 tags: [ansible, automation, ssh, isms-p, multipass]
 ---

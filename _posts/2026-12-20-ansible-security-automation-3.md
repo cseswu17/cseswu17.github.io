@@ -1,6 +1,6 @@
 ---
 title: "Ansible로 보안 점검 자동화하기 (3) 변수·반복·role로 점검 기준과 점검 방법 분리하기"
-date: 2026-12-20 14:20:00 +0900
+date: 2026-12-20 13:20:00 +0900
 categories: [보안 자동화, Ansible]
 tags: [ansible, automation, role, least-privilege, isms-p]
 ---

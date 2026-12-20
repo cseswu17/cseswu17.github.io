@@ -1,6 +1,6 @@
 ---
 title: "Ansible로 보안 점검 자동화하기 (2) ad-hoc 버전 수집과 플레이북 SSH 설정 점검"
-date: 2026-12-20 14:10:00 +0900
+date: 2026-12-20 13:10:00 +0900
 categories: [보안 자동화, Ansible]
 tags: [ansible, automation, ssh, hardening, isms-p]
 ---
